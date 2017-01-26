@@ -1,1 +1,1 @@
-Welcome to the project-2-starter wiki!
+![Trello](https://github.com/shanwan/project-2-starter/blob/master/public/images/TrelloBoard.png)
