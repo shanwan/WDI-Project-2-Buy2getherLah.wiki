@@ -1,1 +1,1 @@
-![Trello](https://github.com/shanwan/project-2-starter/blob/master/public/images/TrelloBoard.png)
+Welcome to WDI-7-Project-2-Buy2getherLah wiki page!
